@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Bottle",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "price": 12.99,
+    "color": "Blue",
+    "weight_g": 320,
+    "usage_duration": "3 years",
+    "temperature_support": "Hot & Cold",
+    "img": "https://images.unsplash.com/photo-1612548402868-1b55e2b4d2f1"
+  },
+  {
+    "id": 2,
+    "name": "HydroMax Flask",
+    "capacity_ml": 1000,
+    "material": "Plastic (BPA-Free)",
+    "price": 8.50,
+    "color": "Green",
+    "weight_g": 200,
+    "usage_duration": "1.5 years",
+    "temperature_support": "Cold Only",
+    "img": "https://images.unsplash.com/photo-1526401485004-2aa7e4b67d6f"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Bottle",
+    "capacity_ml": 500,
+    "material": "Glass",
+    "price": 15.00,
+    "color": "Transparent",
+    "weight_g": 400,
+    "usage_duration": "2 years",
+    "temperature_support": "Cold & Warm (not boiling hot)",
+    "img": "https://images.unsplash.com/photo-1595433707802-94c1d7d5e2c9"
+  },
+  {
+    "id": 4,
+    "name": "ChillMate",
+    "capacity_ml": 1200,
+    "material": "Stainless Steel",
+    "price": 18.75,
+    "color": "Black",
+    "weight_g": 500,
+    "usage_duration": "4 years",
+    "temperature_support": "Hot & Cold",
+    "img": "https://images.unsplash.com/photo-1563371351-4f9b1b8a4a5f"
+  },
+  {
+    "id": 5,
+    "name": "SportyHydrate",
+    "capacity_ml": 600,
+    "material": "Plastic (BPA-Free)",
+    "price": 6.99,
+    "color": "Red",
+    "weight_g": 180,
+    "usage_duration": "1 year",
+    "temperature_support": "Cold Only",
+    "img": "https://images.unsplash.com/photo-1526403227866-7a4f5d2b4b2c"
+  }
+]
